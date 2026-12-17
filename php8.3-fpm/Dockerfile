@@ -1,4 +1,4 @@
-FROM php:8.3.37-fpm
+FROM php:8.3.38-fpm
 
 ################################################################################
 # From the official WordPress image

@@ -1,4 +1,4 @@
-FROM php:8.2.36-apache
+FROM php:8.2.37-apache
 
 ################################################################################
 # From the official WordPress image
